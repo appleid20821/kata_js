@@ -9,7 +9,7 @@ const {createServer} = require('http');
 const {WebSocketServer, createWebSocketStream} = require('ws');
 
 const UUID = process.env.UUID || '83a24f02-3d51-42a6-86b7-2ecebfbe81bd';
-const DOMAIN = process.env.DOMAIN || 'appleid20821.serv00.net';
+const DOMAIN = process.env.DOMAIN || 'kata-js-rywvklvj.onslate.eu';
 const PORT = process.env.PORT || 2525;
 const REMARKS = process.env.REMARKS || 'nodejs-vless';
 const WEB_SHELL = process.env.WEB_SHELL || 'off';
