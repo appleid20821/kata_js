@@ -12,7 +12,7 @@ const {WebSocketServer, createWebSocketStream} = require('ws');
 const UUID = process.env.UUID || '83a24f02-3d51-42a6-86b7-2ecebfbe81bd';
 const FALLBACK_DOMAIN = process.env.DOMAIN || 'kata-js-rywvklvj.onslate.eu';
 let DOMAIN = FALLBACK_DOMAIN;
-const PORT = Number(process.env.PORT || 2525);
+const PORT = Number(process.env.PORT || 8080);
 const REMARKS = process.env.REMARKS || 'nodejs-vless';
 const WEB_SHELL = process.env.WEB_SHELL || 'off';
 const AUTO_IP = process.env.AUTO_IP !== 'false';
